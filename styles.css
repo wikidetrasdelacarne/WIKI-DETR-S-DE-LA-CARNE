@@ -1,0 +1,197 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f8f9fa;
+    color: #202122;
+    line-height: 1.6;
+}
+
+/* ------------------------------------------- */
+/* --- CABECERA Y TÍTULO --- */
+/* ------------------------------------------- */
+.wiki-header {
+    background-color: #fcfcfc;
+    border-bottom: 1px solid #a2a9b1;
+    padding: 10px 20px;
+    text-align: center;
+}
+
+.wiki-header .centered-title {
+    font-size: 2.2em;
+    color: #000;
+    margin: 0;
+    font-weight: bold;
+}
+
+/* ------------------------------------------- */
+/* --- ESTRUCTURA DE DOS COLUMNAS (Flexbox) --- */
+/* ------------------------------------------- */
+.wiki-container {
+    /* Limita el ancho total del contenido y lo centra */
+    max-width: 1200px; 
+    margin: 20px auto; 
+    
+    display: flex; 
+    align-items: flex-start; 
+}
+
+/* COLUMNA IZQUIERDA: SIDEBAR */
+.sidebar-panel {
+    width: 250px; /* ¡ANCHO AUMENTADO! de 200px a 250px para hacer la imagen más grande */
+    min-height: 500px; 
+    padding: 10px;
+    background-color: #f9f9f9;
+    border: 1px solid #a2a9b1;
+    margin-right: 20px; 
+}
+
+/* COLUMNA DERECHA: CONTENIDO PRINCIPAL */
+.wiki-content {
+    flex-grow: 1; /* Ocupa el espacio restante */
+    padding: 20px;
+    background-color: #fff;
+    border: 1px solid #a2a9b1;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.05);
+    min-height: 500px; 
+}
+
+/* ------------------------------------------- */
+/* --- ESTILOS DEL SIDEBAR (Para el logo, si se añade después) --- */
+/* ------------------------------------------- */
+.sidebar-logo img {
+    max-width: 100%;
+    height: auto;
+    border-bottom: 1px solid #a2a9b1;
+    padding-bottom: 5px;
+    margin-bottom: 10px;
+    display: block;
+}
+
+.sidebar-block {
+    margin-bottom: 15px;
+    /* Los paddings se ajustaron en el bloque de la autora para el relleno */
+    padding: 5px; 
+    border: 1px solid #ccc;
+    background-color: #fff;
+}
+
+.sidebar-block h4 {
+    margin: 0 0 5px 0;
+    font-size: 1.1em;
+    color: #333;
+}
+
+.sidebar-block ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.sidebar-block ul li a {
+    text-decoration: none;
+    color: #0066cc;
+    display: block;
+    padding: 3px 0;
+}
+
+.sidebar-block ul li a:hover {
+    text-decoration: underline;
+    background-color: #e6f3ff;
+}
+
+/* ------------------------------------------- */
+/* --- ESTILOS DE LA AUTORA (Erika): AJUSTE FINAL DE RELLENO --- */
+/* ------------------------------------------- */
+.author-info-sidebar {
+    text-align: center; 
+    
+    /* Quitamos el padding interno para que la imagen lo rellene (último ajuste) */
+    padding: 0; 
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    background-color: #fff;
+}
+
+.author-info-sidebar img {
+    /* Forzamos al 100% para que use todo el NUEVO ancho disponible (250px menos bordes) */
+    max-width: 100%; 
+    width: 100%; 
+    height: auto;
+    margin: 0 0 5px 0; 
+    display: block;
+    border-radius: 0; 
+}
+
+.author-info-sidebar .author-caption {
+    font-size: 0.85em; 
+    font-style: italic;
+    color: #666;
+    /* Añadimos padding aquí para que el texto no quede pegado a los bordes */
+    padding: 5px; 
+    margin: 0;
+}
+
+
+/* ------------------------------------------- */
+/* --- ESTILOS DEL CONTENIDO PRINCIPAL --- */
+/* ------------------------------------------- */
+.wiki-text-intro,
+.wiki-image-section, 
+.wiki-video-section {
+    margin-bottom: 30px;
+    padding: 10px;
+    border: 1px solid #dddddd;
+    background-color: #fcfcfc;
+    border-radius: 5px;
+    overflow: auto;
+}
+
+.wiki-content h2 {
+    color: #444;
+    border-bottom: 1px solid #a2a9b1;
+    padding-bottom: 5px;
+    margin-top: 0;
+    font-size: 1.5em;
+}
+
+/* Contenedor de la Imagen Destacada (la que tiene el zoom) */
+.zoom-container {
+    text-align: center;
+    margin: 15px auto; 
+    position: relative; 
+    border: 1px solid #a2a9b1; 
+    max-width: 800px; /* Limita su tamaño */
+    width: 100%;
+}
+.wiki-image {
+    max-width: 100%; 
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    transition: transform 0.1s; 
+    cursor: grab; 
+    transform-origin: 0 0; 
+}
+
+/* ------------------------------------------- */
+/* --- RESTO DE ESTILOS (Video y Footer) --- */
+/* ------------------------------------------- */
+.wiki-video {
+    width: 100%; 
+    max-width: 700px;
+    height: auto;
+    display: block;
+    margin: 10px auto;
+    background-color: #000;
+}
+
+.wiki-footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+    border-top: 1px solid #a2a9b1;
+    background-color: #fcfcfc;
+    color: #555;
+    font-size: 0.9em;
+}
